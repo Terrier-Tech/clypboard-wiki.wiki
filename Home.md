@@ -1,1 +1,1 @@
-Welcome to the clypboard-wiki wiki!
+Welcome to the nexgen-server wiki!
