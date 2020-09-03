@@ -13,7 +13,7 @@ myTemplate = tinyTemplate (user) ->
 
 # generate some HTML
 html = myTemplate {id: '123', name: 'Bob Johnson'}
-# generates: "<div class='user' data-id='123'><div class='name'>Bob Johnson</div><a href="/users/123/profie">Profile</a></div>"
+# "<div class='user' data-id='123'><div class='name'>Bob Johnson</div><a href="/users/123/profie">Profile</a></div>"
 ```
 
 Each tag function accepts one to three arguments:
