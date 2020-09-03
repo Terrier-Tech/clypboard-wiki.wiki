@@ -1,1 +1,1 @@
-Welcome to the nexgen-server wiki!
+Welcome to the Clypboard development wiki!
