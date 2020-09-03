@@ -12,7 +12,8 @@ myTemplate = tinyTemplate (user) ->
         a '.profile', href: "/users/#{user.id}/profile", "Profile"
 
 # generate some HTML
-html = myTemplate someUserObject
+html = myTemplate {id: '123', name: 'Bob Johnson'}
+# generates: "<div class='user' data-id='123'><div class='name'>Bob Johnson</div><a href="/users/123/profie">Profile</a></div>"
 ```
 
 Each tag function accepts one to three arguments:
