@@ -18,5 +18,6 @@ html = myTemplate someUserObject
 Each tag function accepts one to three arguments:
  * A CSS selector string that can include dotted class names and/or a hashed id - this is required for all tags (but can be an empty string).
  * An object containing attributes to apply to the tag - this is entirely optional. The object can contain nested objects and will generate the attributes by joining them with dashes (e.g. data: {id: '123'} will generate data-id='123').
- * A function literal allowing you to nest other tags inside of the current one - this is also optional. If an attributes object is not specified as the second argument but a function is, this function will perform the nesting instead.
+ * A function literal or a string. If it's a string, it will be the text content of the tag. If it's a function, it allows you to nest other tags inside of the current one. These are both optional. 
+ * If only two arguments are passed to the tag function, the last one will be used as the function/content one (i.e. the middle attributes object is ignored).
 
