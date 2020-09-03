@@ -1,0 +1,22 @@
+Clypboard and Lycensed use a small coffeescript library called TinyTemplate to render client-side HTML templates. It's rather opinionated and intrusive, but easy to use and very fast. 
+
+Basically, TinyTemplate defines a global function for each HTML tag that it can render (nearly all of them). You call these functions from inside a tinyTemplate function declaration to declare a template. Once created, the template function can be called - with optional arguments - to generate an HTML string. 
+
+Here's a basic example:
+
+```coffeescript
+# declare the template
+myTemplate = tinyTemplate (user) ->
+    div '.user', data: {id: user.id}, ->
+        div '.name', user.name
+        a '.profile', href: "/users/#{user.id}/profile", "Profile"
+
+# generate some HTML
+html = myTemplate someUserObject
+```
+
+Each tag function accepts one to three arguments:
+ * A CSS selector string that can include dotted class names and/or a hashed id - this is required for all tags (but can be an empty string).
+ * An object containing attributes to apply to the tag - this is entirely optional. The object can contain nested objects and will generate the attributes by joining them with dashes (e.g. data: {id: '123'} will generate data-id='123').
+ * A function literal allowing you to nest other tags inside of the current one - this is also optional. If an attributes object is not specified as the second argument but a function is, this function will perform the nesting instead.
+
