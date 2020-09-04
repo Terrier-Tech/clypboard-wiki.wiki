@@ -22,4 +22,4 @@ Each tag function accepts one to three arguments:
  * A function literal or a string. If it's a string, it will be the text content of the tag. If it's a function, it allows you to nest other tags inside of the current one. These are both optional. 
  * If only two arguments are passed to the tag function, the last one will be used as the function/content one (i.e. the middle attributes object is ignored).
 
-*NOTE*: while all other tag functions are exactly the same as their corresponding tag, the <i> tag is generated with the _icon_ function instead. If you use <i> tags for anything other than icons, well, don't. 
+*NOTE*: while all other tag functions are exactly the same as their corresponding tag, the `<i>` tag is generated with the _icon_ function instead. If you use `<i>` tags for anything other than icons, well, don't. 
