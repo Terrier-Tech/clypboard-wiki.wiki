@@ -1,4 +1,4 @@
-Constants from Ruby that need to be used in Javascript are stored in the constants.js.erb file.  
+Constants from Ruby that need to be used in Javascript are stored in the _constants.js file.  
 
 Constants are specified as:  
      `window.constants.paymentMethods = <%= Payment.payment_methods %>`
