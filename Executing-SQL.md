@@ -16,9 +16,9 @@ end
 
 ## SQL Builder
 
-Alternatively, you can use the SqlBuilder class from plunketts-engine: 
+Alternatively, you can use the SqlBuilder class: 
 
-[https://github.com/Plunketts/plunketts-engine/wiki/SQL-Builder](https://github.com/Plunketts/plunketts-engine/wiki/SQL-Builder)
+https://github.com/Terrier-Tech/sql_builder
 
 
 
