@@ -39,7 +39,7 @@ Symbols are similar to strings except that they can't contain any spaces or spec
 foo = :bar # this is a symbol
 foo.to_s # convert a symbol to a string
 # 'bar'
-'bar'.to_sym # convert a symbol to a string
+'bar'.to_sym # convert a string to a symbol
 # :bar
 ```
 
