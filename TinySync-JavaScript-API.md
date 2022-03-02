@@ -71,10 +71,10 @@ tinysync.db.safeGet(
 )
 ```
 
-If you know the if of a record and only want that one value, you can use the find() method instead:
+If you know the id of a record and only want that one value, you can use the find() method instead:
 
 ```coffeescript
-tinysync.db.safeGet(
+tinysync.db.find(
     'location'
     '2mrJZKtNbMHoaJ'
     {
